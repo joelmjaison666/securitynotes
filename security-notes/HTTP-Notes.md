@@ -1,8 +1,8 @@
-![[screenshot-2026-12-02-at-2-06-54-pm.png]]
+![Client/server overview](screenshot-2026-12-02-at-2-06-54-pm.png)
 
 
 #HTTP #Request
-![[screenshot-2026-12-02-at-2-14-26-pm.png]]
+![HTTP request anatomy](screenshot-2026-12-02-at-2-14-26-pm.png)
 **1. URL:** where the request goes and what you're asking for. Example: `https://example.com/login`
 
 **2. Method type:** what you want to do. The common ones:
@@ -33,7 +33,7 @@ username=aka&password=test123
 
 #HTTP #Response
 
-![[screenshot-2026-12-02-at-2-17-00-pm.png]]
+![HTTP response anatomy](screenshot-2026-12-02-at-2-17-00-pm.png)
 
 **1. Status code:** a number saying how the request went. The ones you'll see constantly:
 
@@ -69,7 +69,7 @@ Server: nginx
 **Request vs response:** a request has a URL and method (what you want). A response has a status code (what happened). Both have headers and a body.
 
 #HowdoesHTTPworks:
-![[screenshot-2026-12-02-at-2-41-57-pm.png]]
+![HTTP exchange over port 80](screenshot-2026-12-02-at-2-41-57-pm.png)
 This diagram shows one full HTTP exchange between your laptop (left) and a web server (right). Time flows from top to bottom.
 
 **Step by step:**
@@ -85,7 +85,7 @@ This diagram shows one full HTTP exchange between your laptop (left) and a web s
 
 **Security point:** port 80 is plain text. Anyone on the network path, like someone on public Wi-Fi, can read the request, the response, and your cookies. That's what HTTPS  fixes by encrypting the traffic, usually on port 443.
 
-![[screenshot-2026-12-02-at-2-48-46-pm.png]]
+![HTTPS exchange over port 443](screenshot-2026-12-02-at-2-48-46-pm.png)
 **What's different from the HTTP slide**
 
 1. **Port 443** (top right) instead of port 80. That's the default port for HTTPS.
@@ -105,7 +105,7 @@ This diagram shows one full HTTP exchange between your laptop (left) and a web s
 - It protects against eavesdropping and tampering on the network, like on public Wi-Fi.
 - It does **not** make a website safe. A phishing site can have a valid padlock, and SQL injection or XSS work just fine over HTTPS. Encryption protects the pipe, not the application.
 
-![[pasted-image-20261202150530.png]]
+![HTTP 1.0 vs 1.1 connection handling](pasted-image-20261202150530.png)
 **HTTP 1.0: new connection every time**
 
 Think of calling a restaurant to order three dishes, but you have to hang up and redial after each one:
@@ -132,4 +132,4 @@ Close
 
 You pay the setup cost once. That's why it's faster. This is exactly what the HTTP 1.1 diagram showed: one open, one close, several requests in between.
 
-![[pasted-image-20261202151229.png]]
+![Modern HTTP: HTTP/2 vs HTTP/3](pasted-image-20261202151229.png)
